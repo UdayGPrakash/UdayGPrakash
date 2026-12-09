@@ -1,10 +1,14 @@
-I’m a tech lead in Bengaluru. I build tools for problems I run into, using coding agents for implementation while I own the product decisions and verification.
+# Uday Prakash
 
-Most of my working repositories are private. The public one is [Quiet Panes](https://github.com/UdayGPrakash/obsidian-quiet-panes), an Obsidian plugin that shows a vault in three calm panes: pinned notes, favourites and notebooks, a note list with previews, and the note. It is in the [Obsidian community directory](https://community.obsidian.md/plugins/quiet-panes).
+I’m a tech lead in Bengaluru. I build tools for problems I run into. Coding agents help me implement them; I decide what to build and test it by using it myself.
 
-Selected work and writing live on [udayprakash.com](https://udayprakash.com).
+## Quiet Panes
 
-**Elsewhere:** [udayprakash.com](https://udayprakash.com) · [photography](https://udayprakash.com/photography) · [LinkedIn](https://www.linkedin.com/in/udaygprakash)
+I wanted to open a notebook in Obsidian and get back to what I was working on. [Quiet Panes](https://github.com/UdayGPrakash/obsidian-quiet-panes) gives me a place to jot things down, file notes into notebooks, and keep the ones I need in sight. The notes stay in ordinary Obsidian folders.
+
+[Add it to Obsidian](https://community.obsidian.md/plugins/quiet-panes) · [See how it works](https://github.com/UdayGPrakash/obsidian-quiet-panes/blob/main/docs/workflow.md)
+
+[Projects and writing](https://udayprakash.com) · [LinkedIn](https://www.linkedin.com/in/udaygprakash)
 
 <!-- writing starts -->
 <!-- writing ends -->
