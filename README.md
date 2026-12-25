@@ -1,12 +1,14 @@
-I’m a tech lead in Bengaluru. I build tools for problems I run into, using AI agents to explore, implement, and verify ideas.
+I’m Uday, a software engineer and tech lead in Bengaluru.
+
+I build software for problems I encounter and experiment with how AI agents change the way we design, build, and verify it.
 
 ## Quiet Panes
 
-I wanted to open a folder in Obsidian and get back to what I was working on. [Quiet Panes](https://github.com/UdayGPrakash/obsidian-quiet-panes) keeps folders, a list of notes, and the note I’m reading side by side. The notes stay in ordinary Obsidian folders.
+An Obsidian plugin that keeps folders, notes, and the editor side by side, without changing how your files are organised.
 
-[Add it to Obsidian](https://community.obsidian.md/plugins/quiet-panes) · [See how it works](https://github.com/UdayGPrakash/obsidian-quiet-panes/blob/main/docs/workflow.md)
+[Install](https://community.obsidian.md/plugins/quiet-panes) · [Source](https://github.com/UdayGPrakash/obsidian-quiet-panes)
 
-**Elsewhere:** [udayprakash.com](https://udayprakash.com) · [X](https://x.com/UdayGPrakash) · [Substack](https://substack.com/@udaygprakash) · [LinkedIn](https://www.linkedin.com/in/udaygprakash) · [Instagram](https://www.instagram.com/udaygprakash/)
+[Website](https://udayprakash.com) · [LinkedIn](https://www.linkedin.com/in/udaygprakash)
 
 <!-- writing starts -->
 <!-- writing ends -->
