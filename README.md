@@ -1,4 +1,4 @@
-I’m a tech lead in Bengaluru. I build tools for problems I run into. Coding agents write the code. I decide what to build and check that it works.
+I’m a tech lead in Bengaluru. I build tools for problems I run into, using AI agents to explore, implement, and verify ideas.
 
 ## Quiet Panes
 
