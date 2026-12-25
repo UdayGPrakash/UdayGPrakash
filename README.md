@@ -2,7 +2,7 @@ I’m a tech lead in Bengaluru. I build tools for problems I run into. Coding ag
 
 ## Quiet Panes
 
-I wanted to open a notebook in Obsidian and get back to what I was working on. [Quiet Panes](https://github.com/UdayGPrakash/obsidian-quiet-panes) keeps notebooks, a list of notes, and the note I’m reading side by side. The notes stay in ordinary Obsidian folders.
+I wanted to open a folder in Obsidian and get back to what I was working on. [Quiet Panes](https://github.com/UdayGPrakash/obsidian-quiet-panes) keeps folders, a list of notes, and the note I’m reading side by side. The notes stay in ordinary Obsidian folders.
 
 [Add it to Obsidian](https://community.obsidian.md/plugins/quiet-panes) · [See how it works](https://github.com/UdayGPrakash/obsidian-quiet-panes/blob/main/docs/workflow.md)
 
